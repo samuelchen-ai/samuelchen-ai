@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Samuel Chen 👋
 
-<!--
-**samuelchen-ai/samuelchen-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build **AI agents** and **private RAG systems** that businesses can actually trust.
 
-Here are some ideas to get you started:
+**What I can help with**
+- 🤖 AI agents that automate real workflows — with human approval before risky actions
+- 🔒 Document Q&A where each user only sees what they're allowed to see
+- ⚙️ Local models (Ollama) or cloud APIs (Claude / OpenAI), chosen by privacy & cost
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech:** Python · Go · LLM agents · RAG · PostgreSQL / pgvector · Docker
+
+**Projects:** 🚧 First project coming soon — see pinned repos below.
+
+📫 Open to freelance work · Reach me via the email on my profile
