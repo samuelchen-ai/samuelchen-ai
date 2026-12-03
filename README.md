@@ -10,6 +10,6 @@ Backend engineer building **self-hosted AI agents** that businesses can actually
 
 **Tech:** Go · Python · Hermes Agent · RAG · PostgreSQL / pgvector · Docker · Prometheus
 
-**Projects:** 🚧 [hermes-business-kit](https://github.com/samuelchen-ai/hermes-business-kit) — self-hosted, enterprise-ready Hermes Agent (in progress)
+**Projects:** [hermes-business-kit](https://github.com/samuelchen-ai/hermes-business-kit) — self-hosted Hermes Agent for business · v0.2.0 · 26/30 on a published evaluation · 90-second demo from a real Slack workspace · Go control plane
 
 📫 Open to freelance work · Reach me via the email on my profile
